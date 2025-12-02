@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Info Pariwisata Indonesia</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">Info Pariwisata Pulau Bali</h1>
+      <nav class="main-nav">
+        <button id="menuHome" class="nav-btn active">Home</button>
+        <button id="menuAbout" class="nav-btn">About</button>
+        <button id="menuKontak" class="nav-btn">Contact</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME (Hero slider) -->
+  <section id="homeSection" class="section">
+    <div class="hero-slider" id="heroSlider" aria-hidden="false">
+      <!-- slides injected by JS -->
+      <button id="prevBtn" class="slider-btn" aria-label="Previous slide">‹</button>
+      <button id="nextBtn" class="slider-btn" aria-label="Next slide">›</button>
+      <div class="slide-fog" aria-hidden="true"></div>
+    </div>
+
+    <!-- Button Jelajah -->
+      <div class="cta-button">
+        <button onclick="showPage('about')">Mulai Jelajah</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT (Search & Cards) -->
+  <section id="aboutSection" class="section hidden">
+    <div class="about-intro">
+      <h2>Temukan Destinasi Wisata Yang Ingin Anda Kunjungi</h2>
+      <p>Ketik nama tempat wisata yang ingin kamu jelajahi</p>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Cari tempat wisata..." />
+      <div class="kategori" id="kategoriWrap">
+        <button class="kategori-btn active" data-kategori="all">Semua</button>
+        <button class="kategori-btn" data-kategori="Pantai">Pantai</button>
+        <button class="kategori-btn" data-kategori="Gunung">Gunung</button>
+        <button class="kategori-btn" data-kategori="Budaya">Budaya</button>
+        <button class="kategori-btn" data-kategori="Sejarah">Sejarah</button>
+      </div>
+    </div>
+
+    <div id="wisataContainer" class="card-container"></div>
+
+    <h3 style="text-align:center;margin-top:20px;">Tempat Wisata Favorite Saya</h3>
+    <div id="favoriteContainer" class="favorite-container"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="kontakSection" class="section hidden">
+    <h2 style="text-align:center;">Hubungi Kami</h2>
+    <form id="kontakForm" class="kontak-form">
+      <input type="text" id="nama" placeholder="Nama" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <textarea id="pesan" placeholder="Pesan atau Saran" required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+    <p id="notifikasi" class="notif hidden">Pesan terkirim!</p>
+  </section>
+
+  <!-- MODAL DETAIL -->
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content" id="detailContent">
+      <button id="closeModal" class="close-btn" aria-label="Close modal">&times;</button>
+      <!-- content injected -->
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">&copy; 2025 - Info Pariwisata Pulau Bali</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
